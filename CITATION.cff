@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file. If you use the data, please also cite the dataset listed under references."
+type: software
+title: "SOWISP viewer"
+abstract: "Interactive viewer of solar PV and wind installed capacity data for peninsular Spain; collected, reconciled, and validated across multiple open sources."
+version: "1.0"
+date-released: "2026-12-06"
+authors:
+  - family-names: "Jiménez-Garrote"
+    given-names: "Antonio"
+    orcid: "https://orcid.org/0000-0002-6957-0015"
+license: MIT
+repository-code: "https://github.com/ajmnzgrrt/SOWISP-viewer.git"
+url: "https://ajmnzgrrt.github.io/SOWISP-viewer/"
+keywords:
+  - "installed capacity"
+  - "renewable energy"
+references:
+  - type: dataset
+    title: "Dataset of: SOWISP - A retrospective high spatial and temporal resolution database of the installed wind and solar PV power in Spain, Solar Energy, 256, 44-54, https://doi.org/10.1016/j.solener.2023.03.009."
+    authors:
+      - family-names: "Jiménez-Garrote"
+        given-names: "Antonio"
+        orcid: "https://orcid.org/0000-0002-6957-0015"
+        family-names: "Sánchez Hernández"
+        given-names: "Guadalupe"
+        orcid: https://orcid.org/0000-0001-6736-8799
+        family-names: "López Cuesta"
+        given-names: "Miguel"
+        orcid: https://orcid.org/0000-0002-6382-3210
+        family-names: "Pozo Vázquez"
+        given-names: "David"
+        orcid: https://orcid.org/0000-0002-1135-4926
+    version: "v2"
+    year: 2026
+    doi: "10.5281/zenodo.24863741"
+    url: "https://github.com/matrasujaen/SOWISP"
+    license: CC-BY-4.0
+  - type: article
+    title: "SOWISP—A retrospective high spatial and temporal resolution database of the installed wind and solar PV power in Spain"
+    authors:
+      - family-names: "Jiménez-Garrote"
+        given-names: "Antonio"
+        orcid: "https://orcid.org/0000-0002-6957-0015"
+        family-names: "Sánchez-Hernández"
+        given-names: "Guadalupe"
+        orcid: https://orcid.org/0000-0001-6736-8799
+        family-names: "López-Cuesta"
+        given-names: "Miguel"
+        orcid: https://orcid.org/0000-0002-6382-3210
+        family-names: "Pozo-Vázquez"
+        given-names: "David"
+        orcid: https://orcid.org/0000-0002-1135-4926
+    journal: "Solar Energy"
+    year: 2023
+    doi: "https://doi.org/10.1016/j.solener.2023.03.009"
